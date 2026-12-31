@@ -83,6 +83,7 @@ php bin/flyok-console oauth:client:create admin client_credentials
 # Cluster (workers run HTTP + listen for cluster messages)
 php bin/flyok-cluster start --pid-file=storage/var/cluster.pid
 php bin/flyok-cluster stop --pid-file=storage/var/cluster.pid
+php bin/flyok-cluster restart --pid-file=storage/var/cluster.pid
 
 # Reindex
 php bin/flyok-console indexer:reindex
