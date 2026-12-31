@@ -164,9 +164,6 @@ Downstream projects keep their own `composer.lock` once they diverge — they do
 
 ## What's *not* in this edition
 
-- **Magento DTOs / cache backend** — `flyokai/magento-dto`, `flyokai/magento-amp-mate`. Add via `composer require` if your project needs them.
-- **Business modules** — `unirgy/rapidflow-*`, `unirgy/license-*`, `unirgy/service-connector`. Project-specific.
-
 If your project is a plain HTTP API and does not need socket-based async services, use [`flyokai/webapi-edition`](https://github.com/flyokai/webapi-edition) instead.
 
 ## License
