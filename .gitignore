@@ -24,3 +24,5 @@
 Thumbs.db
 
 # NOTE: composer.lock IS committed. See README.md for the rationale and update flow.
+
+/keys/

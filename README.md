@@ -1,24 +1,33 @@
 # flyokai/data-service-edition
 
-> Project template for socket-based async data services on the [Flyokai framework](https://github.com/flyokai/flyokai).
+> Project template for socket-based async data services on the [Flyokai framework](https://docs.flyokai.com/).
 
 Includes everything in [`flyokai/webapi-edition`](https://github.com/flyokai/webapi-edition) plus the **data-service stack** — long-running services that accept channel-multiplexed requests over a socket, with OAuth handshake, typed request/response routing, middleware pipeline, and remote iterators.
 
 ## Bootstrap a new project
 
 ```bash
-composer create-project flyokai/data-service-edition my-service dev-dev
+git clone https://github.com/flyokai/data-service-edition.git my-service
 cd my-service
+composer install
+
+# OAuth signing keys (the file mode is checked)
+mkdir -p keys
+openssl genrsa -out keys/oauth-private.key 2048
+openssl rsa -in keys/oauth-private.key -pubout -out keys/oauth-public.key
+chmod 600 keys/*
 
 vendor/bin/flyok-setup install \
     --db-host=localhost \
     --db-user=app \
     --db-pass=secret \
     --db-name=app \
-    --base-url=http://localhost:8080
+    --base-url=http://localhost:8080 \
+    --oauth-private-key=keys/oauth-private.key \
+    --oauth-public-key=keys/oauth-public.key
 ```
 
-`vendor/bin/flyok-setup install` deploys the runtime scripts (`bin/flyok-setup`, `bin/flyok-console`, `bin/flyok-cluster`), creates `storage/flyok.config.json`, generates the OAuth signing keys, and reconciles the database from your `#[Table]`-tagged Solid DTOs.
+`vendor/bin/flyok-setup install` deploys the runtime scripts (`bin/flyok-setup`, `bin/flyok-console`, `bin/flyok-cluster`), creates `storage/flyok.config.json`, and reconciles the database from your `#[Table]`-tagged Solid DTOs.
 
 ## What's included
 
@@ -37,16 +46,15 @@ Full module list:
 |-------|---------|
 | Application core | `flyokai/application`, `flyokai/amphp-injector`, `flyokai/revolt-event-loop` |
 | DTOs / patterns | `flyokai/data-mate`, `flyokai/composition`, `flyokai/generic`, `flyokai/misc` |
-| Schema & search | `flyokai/db-schema`, `flyokai/search-criteria` |
-| Database | `flyokai/laminas-db`, `flyokai/laminas-db-driver-amp`, `flyokai/laminas-db-driver-async`, `flyokai/laminas-db-bulk-update`, `flyokai/zend-db-sql-insertmultiple` |
+| Schema & search | `flyokai/application-core` |
+| Database | `flyokai/laminas-db-driver-amp`, `flyokai/laminas-db-driver-async`, `flyokai/laminas-db-bulk-update`, `flyokai/zend-db-sql-insertmultiple` |
 | Async infra | `flyokai/amp-mate`, `flyokai/amp-data-pipeline`, `flyokai/amp-csv-reader`, `flyokai/amp-opensearch`, `flyokai/amp-channel-dispatcher` |
 | CLI | `flyokai/symfony-console` |
 | Auth | `flyokai/user`, `flyokai/oauth-server` |
 | Indexer | `flyokai/indexer` |
 | **Data service** | **`flyokai/data-service`, `flyokai/data-service-message`** |
-| Docs | `flyokai/flyokai` (metapackage) |
 
-For the framework reference, see `vendor/flyokai/flyokai/README.md` after install.
+For the framework reference, see [docs.flyokai.com](https://docs.flyokai.com/).
 
 ## Architecture (data-service flow)
 
@@ -73,15 +81,14 @@ php bin/flyok-console user:create --uname=admin --email=admin@example.com --role
 php bin/flyok-console oauth:client:create admin client_credentials
 
 # Cluster (workers run HTTP + listen for cluster messages)
-php bin/flyok-cluster start
-php bin/flyok-cluster stop
-php bin/flyok-cluster restart
+php bin/flyok-cluster start --pid-file=storage/var/cluster.pid
+php bin/flyok-cluster stop --pid-file=storage/var/cluster.pid
 
 # Reindex
 php bin/flyok-console indexer:reindex
 
 # Single-process HTTP (testing)
-php bin/flyok-console http:start
+php bin/flyok-console http:start 127.0.0.1:8080 --pid-file=storage/var/http.pid
 ```
 
 ## Adding a request handler
@@ -105,17 +112,17 @@ $routerBuilder->addRoute(MyRequest::class, $this->container->get(MyHandler::clas
 Same as the rest of the framework:
 
 - `main` — stable.
-- `dev` — active. `composer create-project … dev-dev` resolves to it.
+- `dev` — active development.
 
 ## `composer.lock` is committed — and that's intentional
 
-This template ships with a `composer.lock` checked in, and `composer create-project` will use it.
+This template ships with a `composer.lock` checked in, and `composer install` will use it.
 
 ### Why
 
-1. **Reproducibility for new projects.** When someone runs `composer create-project flyokai/data-service-edition my-service`, they get the exact same vendor versions every team member gets. Without the lock, each new project would float to whatever HEAD looks like on every flyokai/* repo at install time — leading to subtle drift.
-2. **Tested combinations.** The lock pins a combination of flyokai/* versions that has been smoke-tested together. Random `dev-dev` HEADs across 26 packages are not.
-3. **Faster installs.** `composer install` (which is what `create-project` runs) reads the lock directly. `composer update` resolves the dependency graph from scratch — much slower and network-heavy.
+1. **Reproducibility for new projects.** When someone clones the template and runs `composer install`, they get the exact same vendor versions every team member gets. Without the lock, each new project would float to whatever HEAD looks like on every flyokai/* repo at install time — leading to subtle drift.
+2. **Tested combinations.** The lock pins a combination of flyokai/* versions that has been smoke-tested together. Random development HEADs across 26 packages are not.
+3. **Faster installs.** `composer install` reads the lock directly. `composer update` resolves the dependency graph from scratch — much slower and network-heavy.
 
 ### Update flow
 
