@@ -94,7 +94,7 @@ php bin/flyok-console http:start 127.0.0.1:8080 --pid-file=storage/var/http.pid
 
 ## Adding a request handler
 
-The [`new-request-handler`](.agents/skills/flyokai-new-request-handler.md) skill scaffolds:
+A new request handler consists of:
 
 1. A request DTO in `Request/MyRequest.php`
 2. A response DTO in `Response/MyResponse.php`
