@@ -44,7 +44,7 @@ The first message on every connection MUST be `AccessToken`. After that, request
 - For framework architecture, read `vendor/flyokai/flyokai/README.md` and `vendor/flyokai/flyokai/AGENTS.md`.
 - For data-service internals, read `vendor/flyokai/data-service/README.md` and `AGENTS.md`.
 - For DI internals, read `vendor/flyokai/flyokai/docs/amphp-injector-flyokai.md` and `vendor/flyokai/amphp-injector/README.md`.
-- The [`new-request-handler`](.agents/skills/flyokai-new-request-handler.md) skill scaffolds a request/response/handler triple plus a `diconfig_worker.php` registration on `dataRouterBuilder:default`.
+- A new request handler needs a request/response/handler triple plus a `diconfig_worker.php` registration on `dataRouterBuilder:default`.
 - Routes must be registered before `Router::onStart()`. Adding a route to a started router throws `Error`.
 - `WeakReference` is used heavily in `Context` — handlers should null-check `context->dispatcher()` before calling it.
 - Messages are serialized via `serialize()`/`unserialize()`. Custom DTOs must support that.
