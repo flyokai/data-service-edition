@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "9cf34aa7d32bcd86939aab170f10549d",
+    "content-hash": "37bd81722de11a68f416e2368bf207a8",
     "packages": [
         {
             "name": "amphp/amp",
@@ -2295,7 +2295,7 @@
         },
         {
             "name": "flyokai/amp-channel-dispatcher",
-            "version": "v1.1.9",
+            "version": "v1.1.10",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flyokai/amp-channel-dispatcher.git",
@@ -2344,13 +2344,13 @@
             "description": "Dispatcher for amphp channel",
             "support": {
                 "issues": "https://github.com/flyokai/amp-channel-dispatcher/issues",
-                "source": "https://github.com/flyokai/amp-channel-dispatcher/tree/v1.1.9"
+                "source": "https://github.com/flyokai/amp-channel-dispatcher/tree/v1.1.10"
             },
             "time": "2026-06-09T18:27:24+00:00"
         },
         {
             "name": "flyokai/amp-csv-reader",
-            "version": "v1.1.9",
+            "version": "v1.1.10",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flyokai/amp-csv-reader.git",
@@ -2390,13 +2390,13 @@
             "description": "Async csv file reader using amphp",
             "support": {
                 "issues": "https://github.com/flyokai/amp-csv-reader/issues",
-                "source": "https://github.com/flyokai/amp-csv-reader/tree/v1.1.9"
+                "source": "https://github.com/flyokai/amp-csv-reader/tree/v1.1.10"
             },
             "time": "2026-06-08T13:10:13+00:00"
         },
         {
             "name": "flyokai/amp-data-pipeline",
-            "version": "v1.1.9",
+            "version": "v1.1.10",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flyokai/amp-data-pipeline.git",
@@ -2435,13 +2435,13 @@
             "description": "Async data pipeline using amphp",
             "support": {
                 "issues": "https://github.com/flyokai/amp-data-pipeline/issues",
-                "source": "https://github.com/flyokai/amp-data-pipeline/tree/v1.1.9"
+                "source": "https://github.com/flyokai/amp-data-pipeline/tree/v1.1.10"
             },
             "time": "2026-06-09T18:27:24+00:00"
         },
         {
             "name": "flyokai/amp-mate",
-            "version": "v1.1.9",
+            "version": "v1.1.10",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flyokai/amp-mate.git",
@@ -2480,13 +2480,13 @@
             "description": "AMPHP helpers",
             "support": {
                 "issues": "https://github.com/flyokai/amp-mate/issues",
-                "source": "https://github.com/flyokai/amp-mate/tree/v1.1.9"
+                "source": "https://github.com/flyokai/amp-mate/tree/v1.1.10"
             },
             "time": "2026-06-08T13:10:13+00:00"
         },
         {
             "name": "flyokai/amp-opensearch",
-            "version": "v1.1.9",
+            "version": "v1.1.10",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flyokai/amp-opensearch.git",
@@ -2534,7 +2534,7 @@
             "description": "opensearch client connection handler backed with amphp/http-client",
             "support": {
                 "issues": "https://github.com/flyokai/amp-opensearch/issues",
-                "source": "https://github.com/flyokai/amp-opensearch/tree/v1.1.9"
+                "source": "https://github.com/flyokai/amp-opensearch/tree/v1.1.10"
             },
             "time": "2026-06-08T13:10:13+00:00"
         },
@@ -2622,11 +2622,11 @@
         },
         {
             "name": "flyokai/application",
-            "version": "v1.1.9",
+            "version": "v1.1.10",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flyokai/application.git",
-                "reference": "d2f0b5a724aca9581013bfb31a841c370f2c1021"
+                "reference": "5d7f3c129c17746ab5e917f891ac8a6a85811086"
             },
             "require": {
                 "amphp/amp": "^3",
@@ -2686,11 +2686,11 @@
                 "MIT"
             ],
             "description": "Flyokai Amphp Application",
-            "time": "2026-12-31T08:14:41+00:00"
+            "time": "2026-12-31T08:41:17+00:00"
         },
         {
             "name": "flyokai/application-core",
-            "version": "v1.1.9",
+            "version": "v1.1.10",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flyokai/application-core.git",
@@ -2735,13 +2735,13 @@
             "description": "Sync framework core for Flyokai: bootstrap, dependency injection, setup steps, console base, schema/DDL columns and repositories. No async runtime (AMPHP event loop / Revolt), so it can be hosted inside synchronous PHP frameworks (e.g. Shopware) via flyokai/marketplace-embedded.",
             "support": {
                 "issues": "https://github.com/flyokai/application-core/issues",
-                "source": "https://github.com/flyokai/application-core/tree/v1.1.9"
+                "source": "https://github.com/flyokai/application-core/tree/v1.1.10"
             },
             "time": "2026-06-10T13:28:46+00:00"
         },
         {
             "name": "flyokai/composition",
-            "version": "v1.1.9",
+            "version": "v1.1.10",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flyokai/composition.git",
@@ -2778,13 +2778,13 @@
             "description": "Composition helpers",
             "support": {
                 "issues": "https://github.com/flyokai/composition/issues",
-                "source": "https://github.com/flyokai/composition/tree/v1.1.9"
+                "source": "https://github.com/flyokai/composition/tree/v1.1.10"
             },
             "time": "2026-06-08T13:10:13+00:00"
         },
         {
             "name": "flyokai/data-mate",
-            "version": "v1.1.9",
+            "version": "v1.1.10",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flyokai/data-mate.git",
@@ -2823,13 +2823,13 @@
             "description": "Data/Dto helpers and base definitions",
             "support": {
                 "issues": "https://github.com/flyokai/data-mate/issues",
-                "source": "https://github.com/flyokai/data-mate/tree/v1.1.9"
+                "source": "https://github.com/flyokai/data-mate/tree/v1.1.10"
             },
             "time": "2026-06-08T13:10:13+00:00"
         },
         {
             "name": "flyokai/data-service",
-            "version": "v1.1.9",
+            "version": "v1.1.10",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flyokai/data-service.git",
@@ -2868,7 +2868,7 @@
         },
         {
             "name": "flyokai/data-service-message",
-            "version": "v1.1.9",
+            "version": "v1.1.10",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flyokai/data-service-message.git",
@@ -2903,7 +2903,7 @@
         },
         {
             "name": "flyokai/generic",
-            "version": "v1.1.9",
+            "version": "v1.1.10",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flyokai/generic.git",
@@ -2938,13 +2938,13 @@
             "description": "Generics definitions",
             "support": {
                 "issues": "https://github.com/flyokai/generic/issues",
-                "source": "https://github.com/flyokai/generic/tree/v1.1.9"
+                "source": "https://github.com/flyokai/generic/tree/v1.1.10"
             },
             "time": "2026-06-08T13:10:13+00:00"
         },
         {
             "name": "flyokai/indexer",
-            "version": "v1.1.9",
+            "version": "v1.1.10",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flyokai/indexer.git",
@@ -2983,7 +2983,7 @@
         },
         {
             "name": "flyokai/laminas-db-bulk-update",
-            "version": "v1.1.9",
+            "version": "v1.1.10",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flyokai/laminas-db-bulk-update.git",
@@ -3036,13 +3036,13 @@
             "description": "LaminasDb bulk insert/update",
             "support": {
                 "issues": "https://github.com/flyokai/laminas-db-bulk-update/issues",
-                "source": "https://github.com/flyokai/laminas-db-bulk-update/tree/v1.1.9"
+                "source": "https://github.com/flyokai/laminas-db-bulk-update/tree/v1.1.10"
             },
             "time": "2026-06-08T13:10:13+00:00"
         },
         {
             "name": "flyokai/laminas-db-driver-amp",
-            "version": "v1.1.9",
+            "version": "v1.1.10",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flyokai/laminas-db-driver-amp.git",
@@ -3081,13 +3081,13 @@
             "description": "Amphp driver for laminas db",
             "support": {
                 "issues": "https://github.com/flyokai/laminas-db-driver-amp/issues",
-                "source": "https://github.com/flyokai/laminas-db-driver-amp/tree/v1.1.9"
+                "source": "https://github.com/flyokai/laminas-db-driver-amp/tree/v1.1.10"
             },
             "time": "2026-06-08T13:10:13+00:00"
         },
         {
             "name": "flyokai/laminas-db-driver-async",
-            "version": "v1.1.9",
+            "version": "v1.1.10",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flyokai/laminas-db-driver-async.git",
@@ -3129,13 +3129,13 @@
             "description": "Async driver for laminas db",
             "support": {
                 "issues": "https://github.com/flyokai/laminas-db-driver-async/issues",
-                "source": "https://github.com/flyokai/laminas-db-driver-async/tree/v1.1.9"
+                "source": "https://github.com/flyokai/laminas-db-driver-async/tree/v1.1.10"
             },
             "time": "2026-06-09T18:27:24+00:00"
         },
         {
             "name": "flyokai/magento-dto",
-            "version": "v1.1.9",
+            "version": "v1.1.10",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flyokai/magento-dto.git",
@@ -3169,13 +3169,13 @@
             "description": "Magento dtos, traits, enums",
             "support": {
                 "issues": "https://github.com/flyokai/magento-dto/issues",
-                "source": "https://github.com/flyokai/magento-dto/tree/v1.1.9"
+                "source": "https://github.com/flyokai/magento-dto/tree/v1.1.10"
             },
             "time": "2026-06-08T13:10:13+00:00"
         },
         {
             "name": "flyokai/misc",
-            "version": "v1.1.9",
+            "version": "v1.1.10",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flyokai/misc.git",
@@ -3221,13 +3221,13 @@
             "description": "Various helpers",
             "support": {
                 "issues": "https://github.com/flyokai/misc/issues",
-                "source": "https://github.com/flyokai/misc/tree/v1.1.9"
+                "source": "https://github.com/flyokai/misc/tree/v1.1.10"
             },
             "time": "2026-06-08T13:10:13+00:00"
         },
         {
             "name": "flyokai/oauth-server",
-            "version": "v1.1.9",
+            "version": "v1.1.10",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flyokai/oauth-server.git",
@@ -3343,7 +3343,7 @@
         },
         {
             "name": "flyokai/symfony-console",
-            "version": "v1.1.9",
+            "version": "v1.1.10",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flyokai/symfony-console.git",
@@ -3383,13 +3383,13 @@
             "description": "Flyokai enhancement of symfony console",
             "support": {
                 "issues": "https://github.com/flyokai/symfony-console/issues",
-                "source": "https://github.com/flyokai/symfony-console/tree/v1.1.9"
+                "source": "https://github.com/flyokai/symfony-console/tree/v1.1.10"
             },
             "time": "2026-06-08T13:10:13+00:00"
         },
         {
             "name": "flyokai/user",
-            "version": "v1.1.9",
+            "version": "v1.1.10",
             "source": {
                 "type": "git",
                 "url": "https://github.com/flyokai/user.git",

@@ -11,7 +11,7 @@
     ],
     "require": {
         "php": "^8.2",
-        "flyokai/application": "^1.1.9",
+        "flyokai/application": "^1.1.10",
         "flyokai/amphp-injector": "^1",
         "flyokai/revolt-event-loop": "^1",
         "flyokai/application-core": "^1.1",
